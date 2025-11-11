@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Para Naye — EZ WIN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="header">
+      <div class="brand">EZ <span class="mini">WIN</span></div>
+      <div class="title">
+        <h1>Para Naye — Broma amistosa</h1>
+        <p class="sub">Presiona <strong>EZ WIN</strong> y descarga. Todo en buena onda.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="left">
+        <div class="preview" id="preview">
+          <img id="skinImg" src="imagenNuv.png" alt="captura">
+          <div class="stamp" id="stamp">EZ WIN</div>
+        </div>
+
+        <div class="controls">
+          <button id="stampBtn" class="btn primary">💥 EZ WIN</button>
+          <button id="downloadBtn" class="btn">⬇ Descargar</button>
+          <button id="resetBtn" class="btn">♻ Reiniciar</button>
+        </div>
+
+        <div class="smallnote">
+          Con cariño y humor, de tu amigo Yil, dedicado para la nuv de Naye con mucho aprecio 💙
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="card">
+          <h3>Frases rápidas</h3>
+          <ul id="phrases">
+            <li>Mira nayeee eres tuu</li>
+            <li>JAJAJAJ que risa nayenuv</li>
+            <li>nah que buena captura</li>
+          </ul>
+        </div>
+
+        <div class="card scoreboard">
+          <h3>Que tan nuv es naye</h3>
+          <div class="score-row">
+            <button id="minus" class="btn tiny">-</button>
+            <div id="score" class="score">0</div>
+            <button id="plus" class="btn tiny">+</button>
+          </div>
+          <small class="muted">porcentaje de que tan nuv es naye segun las jugadotas que eh visto</small>
+        </div>
+
+        <div class="card tips">
+          <h4>Opciones extras</h4>
+          <div class="option">
+            <label><input type="checkbox" id="centerStamp" checked> Centrar sello</label>
+          </div>
+          <div class="option">
+            <label><input type="checkbox" id="transparentStamp"> Sello semi-transparente</label>
+          </div>
+          <div class="option">
+            <label><input type="checkbox" id="glowStamp" checked> Brillo neón</label>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      Creado por Yilmar — broma amistosa · para nayeee
+    </footer>
+  </main>
+
+  <!-- 🔹 SCRIPT PRINCIPAL -->
+  <script src="script.js"></script>
+</body>
+</html>
